@@ -70,3 +70,7 @@ When a mistake is corrected, append a `[LEARN:category]` entry below.
 [LEARN:meta] Dogfooding principles must be enforced: plan-first, spec-then-plan, quality gates, session logs → we follow our own guide.
 
 [LEARN:meta] Template development work (building infrastructure, docs) doesn't create session logs in quality_reports/ → those are for user work (slides, analysis), not meta-work. Keeps template clean for users who fork.
+
+## Workflow Adaptation
+
+[LEARN:adaptation] Lecture workflow → manuscript workflow: remove Beamer-Quarto sync, adapt quality rubric for manuscripts (broken citations, undefined equation refs, missing figures), customize domain-reviewer for HEP physics (theoretical soundness, derivation correctness, phenomenological validity), update verification protocol for PDF output only.
