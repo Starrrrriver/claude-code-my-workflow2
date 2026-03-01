@@ -6,7 +6,7 @@
      See the guide at docs/workflow-guide.html for full documentation. -->
 
 **Project:** HEP Physics Manuscript Generation
-**Institution:** [YOUR INSTITUTION]
+**Institution:** SJTU
 **Branch:** main
 
 ---
