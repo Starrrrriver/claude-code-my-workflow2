@@ -1,8 +1,6 @@
 ---
 paths:
-  - "Slides/**/*.tex"
-  - "Quarto/**/*.qmd"
-  - "scripts/**/*.R"
+  - "Manuscript/**/*.tex"
 ---
 
 # Quality Gates & Scoring Rubrics
@@ -13,29 +11,21 @@ paths:
 - **90/100 = PR** -- ready for deployment
 - **95/100 = Excellence** -- aspirational
 
-## Quarto Slides (.qmd)
+## LaTeX Manuscripts (.tex)
 
 | Severity | Issue | Deduction |
 |----------|-------|-----------|
 | Critical | Compilation failure | -100 |
-| Critical | Equation overflow | -20 |
 | Critical | Broken citation | -15 |
-| Critical | Typo in equation | -10 |
-| Major | Text overflow | -5 |
-| Major | TikZ label overlap | -5 |
-| Major | Notation inconsistency | -3 |
-| Minor | Font size reduction | -1 per slide |
-| Minor | Long lines (>100 chars) | -1 (EXCEPT documented math formulas) |
-
-## R Scripts (.R)
-
-| Severity | Issue | Deduction |
-|----------|-------|-----------|
-| Critical | Syntax errors | -100 |
-| Critical | Domain-specific bugs | -30 |
-| Critical | Hardcoded absolute paths | -20 |
-| Major | Missing set.seed() | -10 |
-| Major | Missing figure generation | -5 |
+| Critical | Undefined equation reference | -15 |
+| Critical | Missing figure file | -10 |
+| Critical | Inconsistent notation (e.g., \mu vs \mu_i) | -10 |
+| Major | Figure without caption | -5 |
+| Major | Table without caption | -5 |
+| Major | Overfull hbox > 10pt | -5 |
+| Major | Abstract > 250 words (PRL limit) | -3 |
+| Minor | Spacing inconsistency | -1 |
+| Minor | Long lines (>100 chars) | -1 (EXCEPT equations) |
 
 ## Beamer Slides (.tex)
 
@@ -56,12 +46,11 @@ paths:
 Generated **only at merge time**. Use `templates/quality-report.md` for format.
 Save to `quality_reports/merges/YYYY-MM-DD_[branch-name].md`.
 
-## Tolerance Thresholds (Research)
-
-<!-- Customize for your domain -->
+## Tolerance Thresholds (HEP Physics)
 
 | Quantity | Tolerance | Rationale |
 |----------|-----------|-----------|
-| Point estimates | [e.g., 1e-6] | [Numerical precision] |
-| Standard errors | [e.g., 1e-4] | [MC variability] |
-| Coverage rates | [e.g., +/- 0.01] | [MC with B reps] |
+| Cross sections | 1% | Experimental precision |
+| Coupling constants | 1e-4 | Theoretical precision |
+| Mass parameters | 0.1 GeV | Typical uncertainty |
+| Branching ratios | 1e-3 | Measurement precision |

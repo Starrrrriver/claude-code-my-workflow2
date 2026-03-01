@@ -1,0 +1,30 @@
+\documentclass[12pt]{article}
+
+% Load preamble
+\input{../Preambles/header.tex}
+
+\title{[Your Manuscript Title]}
+\author{[Your Name]\\[Your Institution]}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\input{abstract.tex}
+
+\input{intro.tex}
+
+\input{theory.tex}
+
+\input{results.tex}
+
+\input{conclusion.tex}
+
+\bibliographystyle{JHEP}
+\bibliography{../Bibliography_base}
+
+\appendix
+\input{appendix.tex}
+
+\end{document}
